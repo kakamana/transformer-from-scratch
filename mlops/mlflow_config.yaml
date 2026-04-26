@@ -1,0 +1,7 @@
+experiment_name: "transformer_from_scratch"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "17_research_reimplementations"
+  project_id: "73"
